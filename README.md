@@ -1,42 +1,59 @@
 🎬 CineVerse – Movie Explorer
 
-CineVerse is a movie discovery website that lets users explore movies, discover trending and upcoming releases, watch trailers, and manage a personal watchlist.
+CineVerse is a movie discovery website built to make exploring movies easier. Browse popular releases, search for movies, watch trailers, check movie details and save titles to your personal watchlist.
 
-✨ Features
+Features
 
 - Browse popular movies
-- Explore trending and upcoming movies
-- Search for movies
-- Filter movies by genre, year, rating, and language
+- Discover trending and upcoming movies
+- Search for movies by title
+- Filter movies by genre, year, rating and language
 - View detailed movie information
 - Watch movie trailers
-- Create a personal watchlist
+- Save movies to a personal watchlist
 - Explore streaming availability
-- Dark and light themes
-- Responsive design
+- Switch between dark and light themes
+- Responsive design for different screen sizes
 
-🛠️ Technologies Used
+Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
-- Bootstrap (if used)
 - TMDB API
+- Netlify Functions
 
-🚀 Getting Started
+Getting Started
 
 1. Clone or download this repository.
-2. Configure your TMDB API credentials locally.
-3. Open "index.html" using VS Code Live Server.
+2. Open the project folder in VS Code.
+3. Configure your TMDB credentials locally as required by the project.
+4. Run the project using VS Code Live Server or the appropriate Netlify development setup.
 
-🔐 API Configuration
+API Configuration
 
-Add your TMDB credentials to your local configuration file. Never publish API tokens or secrets to GitHub.
+CineVerse uses the TMDB API to retrieve movie information.
 
-👨‍💻 Developer
+Configure your API credentials locally. Never upload private API keys or secrets to a public GitHub repository.
 
-Created as a web development learning project.
+Project Structure
 
-👨‍💻 Author
+CineVerse/
+├── assets/
+├── css/
+├── js/
+├── netlify/
+│   └── functions/
+├── index.html
+├── netlify.toml
+└── README.md
 
-GitHub: https://github.com/rohith2325
+Author
+
+Rohith
+
+GitHub: "rohith2325" (https://github.com/rohith2325)
+
+License
+
+See the "LICENSE" (LICENSE) file for the project's license.
